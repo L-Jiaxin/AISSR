@@ -5,7 +5,6 @@ This is an official PyTorch Implementation of **Aligning Instance-Semantic Spars
 ## Dependencies
 * PyTorch
 * PyTorch3D
-* Open3D
 * PyTorch Lightning
 * [SparseMax](https://github.com/aced125/sparsemax)
 * Open3D for visualization.
