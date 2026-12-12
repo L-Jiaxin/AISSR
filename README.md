@@ -51,11 +51,11 @@ If you use our code for research, please cite our paper:
   journal={IEEE Transactions on Visualization and Computer Graphics}, 
   title={Aligning Instance-Semantic Sparse Representation towards Unsupervised Object Segmentation and Shape Abstraction with Repeatable Primitives}, 
   year={2025},
-  volume={},
-  number={},
-  pages={},
+  volume={31},
+  number={10},
+  pages={6884--6898},
   keywords={},
-  doi={}
+  doi={10.1109/TVCG.2025.3532081}
   }
 ```
 
